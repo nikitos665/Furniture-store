@@ -18,21 +18,21 @@
 - `src/main/java/ru/comfort/app/RawMaterialCalculator.java` — метод расчета сырья.
 - `src/main/resources/*_import.xlsx` — исходные таблицы заказчика.
 
-## Окна
+# Окна
 
-# Главное окно
+## Главное окно
 
  <img width="1446" height="924" alt="image" src="https://github.com/user-attachments/assets/8ecc2cdb-c82d-4e47-859f-60d463462d15" />
  
-# Окно редактирования
+## Окно редактирования
 
 <img width="879" height="414" alt="image" src="https://github.com/user-attachments/assets/e705a06e-728b-4e38-ab53-855375bd844c" />
 
-# Окно добавления
+## Окно добавления
 
 <img width="880" height="416" alt="image" src="https://github.com/user-attachments/assets/c6efc105-7390-45c7-806c-ba6eca3c4947" />
 
-# Окно цеха
+## Окно цеха
 
 <img width="1220" height="764" alt="image" src="https://github.com/user-attachments/assets/5523eb48-b966-4c8b-853a-b90ed477a183" />
 
